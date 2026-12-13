@@ -1,8 +1,8 @@
 <div align="center">
-  <img alt="Capa_podcast" src="https://github.com/user-attachments/assets/f40d9b5a-e74e-4fab-ab39-3fa45bab91dc" />
+  <img alt="Capa_podcast" src="https://github.com/user-attachments/assets/f40d9b5a-e74e-4fab-ab39-3fa45bab91dc" width="200" height="200" />
 </div>
 
-# Projeto Podcast Gerado por I.A.s
+# Projeto Podcast Gerado por I.A
 
 > ℹ️ **NOTE:** Este é o repositório desenvolvido para uma atividade para DIO
 
