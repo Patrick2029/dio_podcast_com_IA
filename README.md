@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="2048" height="2048" alt="Capa_podcast" src="https://github.com/user-attachments/assets/f40d9b5a-e74e-4fab-ab39-3fa45bab91dc" />
+  <img alt="Capa_podcast" src="https://github.com/user-attachments/assets/f40d9b5a-e74e-4fab-ab39-3fa45bab91dc" />
 </div>
 
 # Projeto Podcast Gerado por I.A.s
